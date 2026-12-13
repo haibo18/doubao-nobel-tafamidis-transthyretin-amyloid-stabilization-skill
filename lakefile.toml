@@ -1,0 +1,5 @@
+name = "doubao-nobel-tafamidis-transthyretin-amyloid-stabilization-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
